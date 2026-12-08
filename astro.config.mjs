@@ -15,25 +15,49 @@ export default defineConfig({
                 {
                     label: 'General Support',
                     items: [
-                        { autogenerate: { directory: 'General Support' } }
+                        'general-support/contact-us',
+                        'general-support/miles',
+                        'general-support/schedule-a-callback',
+                        'general-support/service-status'
                     ]
                 },
                 {
                     label: 'Purchase Support',
                     items: [
-                        { autogenerate: { directory: 'Purchase Support' } }
+                        'purchase-support/ebay-orders',
+                        'purchase-support/sticker-orders'
                     ]
                 },
                 {
                     label: 'Software',
                     items: [
-                        { autogenerate: { directory: 'Software' } }
+                        'software/eol',
+                        'software/media-converter',
+                        'software/sonic-tracker',
+                        {
+                            label: 'TB App',
+                            items: [
+                                'software/tb-app/android',
+                                'software/tb-app/cli',
+                                'software/tb-app/ios',
+                                'software/tb-app/windows'
+                            ]
+                        }
                     ]
                 },
                 {
                     label: 'Developer Resources',
                     items: [
-                        { autogenerate: { directory: 'Developer Resources' } }
+                        'developer-resources/open-source-contributions',
+                        {
+                            label: 'API',
+                            items: [
+                                'developer-resources/api/blog',
+                                'developer-resources/api/motd',
+                                'developer-resources/api/products',
+                                'developer-resources/api/updates'
+                            ]
+                        }
                     ]
                 }
             ]
