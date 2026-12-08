@@ -27,7 +27,18 @@ export default defineConfig({
                 {
                     label: 'Software',
                     items: [
-                        { autogenerate: { directory: 'Software' } }
+                        'Software/eol',
+                        'Software/media-converter',
+                        'Software/sonic-tracker',
+                        {
+                            label: 'TB App',
+                            items: [
+                                'Software/tb-app/android',
+                                'Software/tb-app/cli',
+                                'Software/tb-app/ios',
+                                'Software/tb-app/windows'
+                            ]
+                        }
                     ]
                 },
                 {
