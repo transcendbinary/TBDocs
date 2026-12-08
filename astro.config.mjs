@@ -15,32 +15,32 @@ export default defineConfig({
                 {
                     label: 'General Support',
                     items: [
-                        'General Support/contact-us',
-                        'General Support/miles',
-                        'General Support/schedule-a-callback',
-                        'General Support/service-status'
+                        'general-support/contact-us',
+                        'general-support/miles',
+                        'general-support/schedule-a-callback',
+                        'general-support/service-status'
                     ]
                 },
                 {
                     label: 'Purchase Support',
                     items: [
-                        'Purchase Support/ebay-orders',
-                        'Purchase Support/sticker-orders'
+                        'purchase-support/ebay-orders',
+                        'purchase-support/sticker-orders'
                     ]
                 },
                 {
                     label: 'Software',
                     items: [
-                        'Software/eol',
-                        'Software/media-converter',
-                        'Software/sonic-tracker',
+                        'software/eol',
+                        'software/media-converter',
+                        'software/sonic-tracker',
                         {
                             label: 'TB App',
                             items: [
-                                'Software/tb-app/android',
-                                'Software/tb-app/cli',
-                                'Software/tb-app/ios',
-                                'Software/tb-app/windows'
+                                'software/tb-app/android',
+                                'software/tb-app/cli',
+                                'software/tb-app/ios',
+                                'software/tb-app/windows'
                             ]
                         }
                     ]
@@ -48,14 +48,14 @@ export default defineConfig({
                 {
                     label: 'Developer Resources',
                     items: [
-                        'Developer Resources/open-source-contributions',
+                        'developer-resources/open-source-contributions',
                         {
                             label: 'API',
                             items: [
-                                'Developer Resources/api/blog',
-                                'Developer Resources/api/motd',
-                                'Developer Resources/api/products',
-                                'Developer Resources/api/updates'
+                                'developer-resources/api/blog',
+                                'developer-resources/api/motd',
+                                'developer-resources/api/products',
+                                'developer-resources/api/updates'
                             ]
                         }
                     ]
