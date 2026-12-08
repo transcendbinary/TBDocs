@@ -15,13 +15,17 @@ export default defineConfig({
                 {
                     label: 'General Support',
                     items: [
-                        { autogenerate: { directory: 'General Support' } }
+                        'General Support/contact-us',
+                        'General Support/miles',
+                        'General Support/schedule-a-callback',
+                        'General Support/service-status'
                     ]
                 },
                 {
                     label: 'Purchase Support',
                     items: [
-                        { autogenerate: { directory: 'Purchase Support' } }
+                        'Purchase Support/ebay-orders',
+                        'Purchase Support/sticker-orders'
                     ]
                 },
                 {
@@ -44,7 +48,16 @@ export default defineConfig({
                 {
                     label: 'Developer Resources',
                     items: [
-                        { autogenerate: { directory: 'Developer Resources' } }
+                        'Developer Resources/open-source-contributions',
+                        {
+                            label: 'API',
+                            items: [
+                                'Developer Resources/api/blog',
+                                'Developer Resources/api/motd',
+                                'Developer Resources/api/products',
+                                'Developer Resources/api/updates'
+                            ]
+                        }
                     ]
                 }
             ]
